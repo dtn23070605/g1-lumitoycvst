@@ -104,9 +104,6 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
-        <p style={{ textAlign: 'center', marginTop: '2rem', color: 'var(--lumi-gray)', fontSize: '0.9rem' }}>
-          💡 Replace placeholder names with your actual team members' names and photos.
-        </p>
       </div>
     </>
   )
