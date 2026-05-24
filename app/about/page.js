@@ -9,11 +9,8 @@ export default function AboutPage() {
   ]
 
   const team = [
-    { name: 'Team Member 1', role: 'CEO & Founder', emoji: '👩‍💼' },
-    { name: 'Team Member 2', role: 'Head of Product', emoji: '👨‍💻' },
-    { name: 'Team Member 3', role: 'Marketing Lead', emoji: '👩‍🎨' },
-    { name: 'Team Member 4', role: 'Operations', emoji: '👨‍🔧' },
-    { name: 'Team Member 5', role: 'AR Developer', emoji: '👩‍💻' },
+    { name: 'Bùi Tố Uyên', role: 'CEO & Founder', emoji: '👩‍💼' },
+    { name: 'Nguyễn Tiến Đạt', role: 'Head of Product', emoji: '👨‍💻' },
   ]
 
   return (
