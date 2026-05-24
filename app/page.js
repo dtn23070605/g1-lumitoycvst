@@ -1,3 +1,11 @@
+import Image from 'next/image'
+import LumiClassicsImage from './productimages/LumiClassics.png'
+import LumiDoctorKitImage from './productimages/LumiDoctorKit.png'
+import LumiElectronicsImage from './productimages/LumiElectronics.png'
+import LumiGloobyEarthImage from './productimages/LumiGloobyEarth.png'
+import LumiPlugoAnimalsImage from './productimages/LumiPlugoAnimals.png'
+import LumiTunesImage from './productimages/LumiTunes.png'
+
 export default function HomePage() {
   const products = [
     {
@@ -5,7 +13,7 @@ export default function HomePage() {
       price: '595,000',
       age: 'Ages 4–8',
       badge: 'Flagship ⭐',
-      emoji: '🌍',
+      image: LumiGloobyEarthImage,
       desc: 'An AR-powered smart globe that brings the world to life. Scan any country and watch it transform into an interactive 3D experience.',
       tags: ['AR Globe', 'Geography', 'STEM', 'Vietnamese'],
       color: '#F3EEFF',
@@ -15,7 +23,7 @@ export default function HomePage() {
       price: '450,000',
       age: 'Ages 4–8',
       badge: 'Best Seller 🔥',
-      emoji: '🦁',
+      image: LumiPlugoAnimalsImage,
       desc: 'Interactive animal learning kit with AR animals that leap off the cards. Learn animal sounds, habitats, and facts through play.',
       tags: ['Animals', 'AR Cards', 'Nature', 'Fun'],
       color: '#FFF8E7',
@@ -25,17 +33,17 @@ export default function HomePage() {
       price: '495,000',
       age: 'Ages 4–8',
       badge: 'New 🆕',
-      emoji: '🧩',
+      image: LumiClassicsImage,
       desc: 'Timeless board games reimagined with AR magic. Classic games meet modern technology for endless family fun.',
       tags: ['Board Game', 'Family', 'Strategy', 'Classic'],
       color: '#E8F9F6',
     },
     {
-      name: 'Lumi Electronic',
+      name: 'Lumi Electronics',
       price: '450,000',
       age: 'Ages 6–10',
       badge: 'Popular ⚡',
-      emoji: '⚡',
+      image: LumiElectronicsImage,
       desc: 'Discover the world of electronics, one circuit at a time. Build real circuits and watch AR simulations explain how they work.',
       tags: ['Electronics', 'STEM', 'Coding', 'Science'],
       color: '#FFF0F5',
@@ -45,7 +53,7 @@ export default function HomePage() {
       price: '495,000',
       age: 'Ages 4–8',
       badge: 'Creative 🎵',
-      emoji: '🎵',
+      image: LumiTunesImage,
       desc: 'A musical journey where kids create beats, learn instruments, and compose their own songs with AR music guides.',
       tags: ['Music', 'Creative', 'Rhythm', 'Art'],
       color: '#FFF8E7',
@@ -55,7 +63,7 @@ export default function HomePage() {
       price: '495,000',
       age: 'Ages 4–8',
       badge: 'Role Play 🩺',
-      emoji: '🩺',
+      image: LumiDoctorKitImage,
       desc: 'Become a little doctor! AR-enhanced medical kit teaches children about the human body, health, and caring for others.',
       tags: ['Role Play', 'Health', 'Science', 'Empathy'],
       color: '#F3EEFF',
@@ -124,7 +132,13 @@ export default function HomePage() {
             <div key={p.name} className="product-card">
               <div className="product-badge">{p.badge}</div>
               <div className="product-img" style={{ background: `linear-gradient(135deg, ${p.color}, white)` }}>
-                <span style={{ fontSize: '5rem' }}>{p.emoji}</span>
+                <Image
+                  src={p.image}
+                  alt={p.name}
+                  width={280}
+                  height={200}
+                  style={{ objectFit: 'contain', width: '100%', height: '100%' }}
+                />
               </div>
               <div className="product-info">
                 <div className="product-age">{p.age}</div>
