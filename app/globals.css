@@ -1,31 +1,34 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap');
 
 :root {
-  --lumi-purple: #6C3FC5;
-  --lumi-purple-dark: #4A2A8F;
-  --lumi-purple-light: #9B72E8;
-  --lumi-yellow: #FFD447;
-  --lumi-orange: #FF7A35;
-  --lumi-teal: #3ECFB2;
-  --lumi-pink: #FF6B9D;
+  --lumi-purple: #2B3786;
+  --lumi-purple-dark: #1a2460;
+  --lumi-purple-light: #2162BD;
+  --lumi-yellow: #FDD218;
+  --lumi-yellow-light: #ECDF98;
+  --lumi-teal: #278AA8;
+  --lumi-blue: #135CBC;
+  --lumi-cream: #FFF7DD;
+  --lumi-mint: #C2FFE1;
   --lumi-bg: #FAFAF7;
   --lumi-white: #FFFFFF;
-  --lumi-text: #1A1A2E;
+  --lumi-text: #110F0D;
   --lumi-gray: #6B7280;
-  --lumi-light: #F3EEFF;
+  --lumi-light: #EEF1FF;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Poppins', sans-serif;
   background: var(--lumi-bg);
   color: var(--lumi-text);
   -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4 {
-  font-family: 'Baloo 2', cursive;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
 }
 
 /* Navbar */

@@ -54,7 +54,7 @@ function Footer() {
           <div className="footer-col">
             <h4>Products</h4>
             <ul>
-              <li><a href="/">Lumi Glooby</a></li>
+              <li><a href="/">Lumi Glooby Earth</a></li>
               <li><a href="/">Lumi Plugo Animals</a></li>
               <li><a href="/">Lumi Classics</a></li>
               <li><a href="/">Lumi Electronic</a></li>

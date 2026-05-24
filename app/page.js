@@ -1,9 +1,9 @@
 export default function HomePage() {
   const products = [
     {
-      name: 'Lumi Glooby',
+      name: 'Lumi Glooby Earth',
       price: '595,000',
-      age: 'Ages 5–10',
+      age: 'Ages 4–8',
       badge: 'Flagship ⭐',
       emoji: '🌍',
       desc: 'An AR-powered smart globe that brings the world to life. Scan any country and watch it transform into an interactive 3D experience.',
@@ -63,7 +63,7 @@ export default function HomePage() {
   ]
 
   const features = [
-    { icon: '🛡️', title: 'Safety Certified', desc: 'All products meet international safety standards with certified non-toxic materials.' },
+    { icon: '🛡️', title: 'Safety Certified', desc: 'Designed to meet EN71, ASTM & QCVN standards with certified non-toxic materials.' },
     { icon: '🇻🇳', title: 'Vietnamese Language', desc: 'Full Vietnamese language support — designed for local kids and families.' },
     { icon: '📱', title: 'Free App Included', desc: 'Download the LumiToy app for iOS and Android, free with every purchase.' },
     { icon: '🎓', title: 'Curriculum Aligned', desc: 'Content designed to complement the Vietnamese national curriculum for ages 4–8.' },
@@ -95,12 +95,12 @@ export default function HomePage() {
             <div className="stat-label">Product Lines</div>
           </div>
           <div className="stat-item">
-            <div className="stat-num">4–10</div>
+            <div className="stat-num">4–8</div>
             <div className="stat-label">Age Range</div>
           </div>
           <div className="stat-item">
-            <div className="stat-num">100%</div>
-            <div className="stat-label">Safety Certified</div>
+            <div className="stat-num" style={{fontSize:'1rem', paddingTop:'0.4rem'}}>EN71 · ASTM · QCVN</div>
+            <div className="stat-label">Safety Standards</div>
           </div>
           <div className="stat-item">
             <div className="stat-num">2 yr</div>
