@@ -34,21 +34,21 @@ export default function ContactPage() {
               <div className="contact-icon">📍</div>
               <div>
                 <h4>Address</h4>
-                <p>Hanoi, Vietnam</p>
+                <p>15 Nguyễn Trãi, Thanh Xuân, Hà Nội</p>
               </div>
             </div>
             <div className="contact-item">
               <div className="contact-icon">📧</div>
               <div>
                 <h4>Email</h4>
-                <p>hello@lumitoy.vn</p>
+                <p><a href="mailto:hello@lumitoy.vn">hello@lumitoy.vn</a></p>
               </div>
             </div>
             <div className="contact-item">
               <div className="contact-icon">📱</div>
               <div>
                 <h4>Phone / Zalo</h4>
-                <p>+84 xxx xxx xxx</p>
+                <p><a href="tel:+84912345678">+84 912 345 678</a></p>
               </div>
             </div>
             <div className="contact-item">
